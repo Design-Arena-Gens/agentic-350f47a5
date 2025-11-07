@@ -1,0 +1,8 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+a { cursor: pointer; }
+button { cursor: pointer; }
+img { max-width: 100%; display: block; }
+@media (min-width: 900px) {
+  section { grid-template-columns: 1.1fr 0.9fr !important; }
+}
